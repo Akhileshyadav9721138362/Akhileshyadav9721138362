@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="100%" height="100%">
   <defs>
     <!-- Background Gradient -->
     <linearGradient id="skillsBg" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -9,14 +9,14 @@
 
     <!-- Column Card Gradient -->
     <linearGradient id="colBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.75" />
-      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.9" />
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.95" />
     </linearGradient>
 
     <!-- Skill Chip Gradient -->
     <linearGradient id="chipBg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0e1f38" />
-      <stop offset="100%" stop-color="#162c4e" />
+      <stop offset="0%" stop-color="#0d1b30" />
+      <stop offset="100%" stop-color="#13243f" />
     </linearGradient>
 
     <!-- Bus Gradient -->
@@ -26,20 +26,17 @@
       <stop offset="100%" stop-color="#38bdf8" />
     </linearGradient>
 
+    <!-- MATLAB Membrane Gradient -->
+    <linearGradient id="matlabGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ea580c" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+
     <filter id="skGlow" x="-20%" y="-20%" width="140%" height="140%">
       <feGaussianBlur stdDeviation="3" result="blur" />
       <feMerge>
         <feMergeNode in="blur" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
-
-    <filter id="skGlowIntense" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="5" result="blur1" />
-      <feGaussianBlur stdDeviation="2" result="blur2" />
-      <feMerge>
-        <feMergeNode in="blur1" />
-        <feMergeNode in="blur2" />
         <feMergeNode in="SourceGraphic" />
       </feMerge>
     </filter>
@@ -51,11 +48,11 @@
 
   <style>
     .col-title { font-family: 'Segoe UI', system-ui, sans-serif; font-weight: 700; font-size: 13.5px; fill: #f8fafc; letter-spacing: 0.5px; }
-    .skill-text { font-family: 'Segoe UI', system-ui, sans-serif; font-weight: 600; font-size: 12px; fill: #e2e8f0; }
+    .skill-text { font-family: 'Segoe UI', system-ui, sans-serif; font-weight: 600; font-size: 12.5px; fill: #e2e8f0; }
 
     @keyframes liveBeacon {
-      0%, 100% { r: 3.5px; opacity: 0.5; }
-      50% { r: 5.5px; opacity: 1; filter: drop-shadow(0 0 6px #00f2fe); }
+      0%, 100% { opacity: 0.6; }
+      50% { opacity: 1; filter: drop-shadow(0 0 6px #00f2fe); }
     }
 
     @keyframes flowBus {
@@ -68,12 +65,8 @@
       50% { stroke-opacity: 0.9; stroke: #00f2fe; }
     }
 
-    .chip-led-1 { animation: liveBeacon 2s infinite ease-in-out; }
-    .chip-led-2 { animation: liveBeacon 2s infinite ease-in-out 0.4s; }
-    .chip-led-3 { animation: liveBeacon 2s infinite ease-in-out 0.8s; }
-    .chip-led-4 { animation: liveBeacon 2s infinite ease-in-out 1.2s; }
-    .chip-led-5 { animation: liveBeacon 2s infinite ease-in-out 1.6s; }
-
+    .chip-led { animation: liveBeacon 2.5s infinite ease-in-out; }
+    
     .bus-trace {
       stroke-dasharray: 10 6;
       animation: flowBus 3s linear infinite;
@@ -85,137 +78,215 @@
   </style>
 
   <!-- Container -->
-  <rect width="900" height="320" rx="14" fill="url(#skillsBg)" stroke="#1e293b" stroke-width="1.2" />
-  <rect width="900" height="320" rx="14" fill="url(#skGrid)" />
+  <rect width="900" height="340" rx="14" fill="url(#skillsBg)" stroke="#1e293b" stroke-width="1.2" />
+  <rect width="900" height="340" rx="14" fill="url(#skGrid)" />
 
   <!-- Flowing Circuit Backbone -->
-  <path d="M 50,45 L 850,45" fill="none" stroke="#0f2942" stroke-width="2" />
-  <path d="M 50,45 L 850,45" fill="none" stroke="url(#busGrad)" stroke-width="2" class="bus-trace" filter="url(#skGlow)" />
+  <path d="M 40,40 L 860,40" fill="none" stroke="#0f2942" stroke-width="2" />
+  <path d="M 40,40 L 860,40" fill="none" stroke="url(#busGrad)" stroke-width="2" class="bus-trace" filter="url(#skGlow)" />
 
   <!-- ==================== COLUMN 1: Engineering & Automation ==================== -->
-  <g transform="translate(35, 25)">
-    <!-- Column Card -->
-    <rect width="260" height="270" rx="10" fill="url(#colBg)" stroke="#0284c7" stroke-width="1" class="col-border" />
+  <g transform="translate(35, 20)">
+    <rect width="260" height="295" rx="10" fill="url(#colBg)" stroke="#0284c7" stroke-width="1" class="col-border" />
     
     <!-- Column Header -->
-    <g transform="translate(20, 28)">
-      <circle cx="0" cy="0" r="4.5" fill="#00f2fe" class="chip-led-1" filter="url(#skGlow)" />
+    <g transform="translate(20, 26)">
+      <circle cx="0" cy="0" r="4.5" fill="#00f2fe" class="chip-led" filter="url(#skGlow)" />
       <text x="12" y="4" class="col-title">Engineering &amp; Automation</text>
     </g>
 
-    <!-- Skill 1: Power Systems -->
-    <g transform="translate(20, 52)">
-      <rect width="220" height="36" rx="6" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
-      <circle cx="16" cy="18" r="3.5" fill="#00f2fe" class="chip-led-1" />
-      <text x="32" y="22" class="skill-text">Power Systems</text>
+    <!-- Skill 1: Power Systems (Transmission Tower Logo) -->
+    <g transform="translate(18, 48)">
+      <rect width="224" height="42" rx="7" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
+      <!-- Official Transmission Tower Vector -->
+      <g transform="translate(14, 9) scale(0.95)">
+        <path d="M 12,2 L 4,24 L 20,24 Z" fill="none" stroke="#38bdf8" stroke-width="1.5" />
+        <line x1="2" y1="10" x2="22" y2="10" stroke="#00f2fe" stroke-width="1.5" />
+        <line x1="0" y1="17" x2="24" y2="17" stroke="#00f2fe" stroke-width="1.5" />
+        <line x1="7" y1="10" x2="17" y2="17" stroke="#38bdf8" stroke-width="1" />
+        <line x1="17" y1="10" x2="7" y2="17" stroke="#38bdf8" stroke-width="1" />
+      </g>
+      <text x="46" y="26" class="skill-text">Power Systems</text>
     </g>
 
-    <!-- Skill 2: PLC Automation -->
-    <g transform="translate(20, 98)">
-      <rect width="220" height="36" rx="6" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
-      <circle cx="16" cy="18" r="3.5" fill="#38bdf8" class="chip-led-2" />
-      <text x="32" y="22" class="skill-text">PLC Automation</text>
+    <!-- Skill 2: PLC Automation (Microcontroller / PLC Vector Logo) -->
+    <g transform="translate(18, 98)">
+      <rect width="224" height="42" rx="7" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
+      <g transform="translate(14, 10) scale(0.95)">
+        <rect x="2" y="2" width="20" height="20" rx="3" fill="#0f172a" stroke="#00f2fe" stroke-width="1.5" />
+        <circle cx="8" cy="8" r="1.5" fill="#38bdf8" />
+        <circle cx="16" cy="8" r="1.5" fill="#00f2fe" />
+        <path d="M 6,15 L 18,15" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round" />
+        <!-- Pins -->
+        <line x1="7" y1="0" x2="7" y2="2" stroke="#38bdf8" stroke-width="1.2" />
+        <line x1="12" y1="0" x2="12" y2="2" stroke="#38bdf8" stroke-width="1.2" />
+        <line x1="17" y1="0" x2="17" y2="2" stroke="#38bdf8" stroke-width="1.2" />
+        <line x1="7" y1="22" x2="7" y2="24" stroke="#38bdf8" stroke-width="1.2" />
+        <line x1="12" y1="22" x2="12" y2="24" stroke="#38bdf8" stroke-width="1.2" />
+        <line x1="17" y1="22" x2="17" y2="24" stroke="#38bdf8" stroke-width="1.2" />
+      </g>
+      <text x="46" y="26" class="skill-text">PLC Automation</text>
     </g>
 
-    <!-- Skill 3: SCADA Systems -->
-    <g transform="translate(20, 144)">
-      <rect width="220" height="36" rx="6" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
-      <circle cx="16" cy="18" r="3.5" fill="#00f2fe" class="chip-led-3" />
-      <text x="32" y="22" class="skill-text">SCADA Systems</text>
+    <!-- Skill 3: SCADA Systems (SCADA HMI Dashboard Vector Logo) -->
+    <g transform="translate(18, 148)">
+      <rect width="224" height="42" rx="7" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
+      <g transform="translate(14, 11) scale(0.95)">
+        <rect x="1" y="1" width="22" height="16" rx="2" fill="#0f172a" stroke="#38bdf8" stroke-width="1.4" />
+        <path d="M 4,11 L 8,7 L 13,10 L 19,5" fill="none" stroke="#00f2fe" stroke-width="1.5" stroke-linecap="round" />
+        <line x1="8" y1="18" x2="16" y2="18" stroke="#38bdf8" stroke-width="1.5" />
+        <line x1="12" y1="17" x2="12" y2="21" stroke="#38bdf8" stroke-width="1.5" />
+      </g>
+      <text x="46" y="26" class="skill-text">SCADA Systems</text>
     </g>
 
-    <!-- Skill 4: MATLAB Simulation -->
-    <g transform="translate(20, 190)">
-      <rect width="220" height="36" rx="6" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
-      <circle cx="16" cy="18" r="3.5" fill="#38bdf8" class="chip-led-4" />
-      <text x="32" y="22" class="skill-text">MATLAB</text>
+    <!-- Skill 4: MATLAB (Official Membrane Wave Vector Logo) -->
+    <g transform="translate(18, 198)">
+      <rect width="224" height="42" rx="7" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
+      <g transform="translate(14, 11) scale(0.95)">
+        <path d="M 2,16 Q 7,2 12,12 Q 17,22 22,8 L 22,18 L 2,18 Z" fill="url(#matlabGrad)" opacity="0.9" />
+        <path d="M 2,16 Q 7,2 12,12 Q 17,22 22,8" fill="none" stroke="#f59e0b" stroke-width="1.8" />
+      </g>
+      <text x="46" y="26" class="skill-text">MATLAB</text>
+    </g>
+
+    <!-- Skill 5: Sensor Interfacing -->
+    <g transform="translate(18, 248)">
+      <rect width="224" height="36" rx="6" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
+      <circle cx="26" cy="18" r="4" fill="#00f2fe" class="chip-led" />
+      <text x="46" y="22" class="skill-text">Sensor Interfacing</text>
     </g>
   </g>
 
   <!-- ==================== COLUMN 2: Programming & Development ==================== -->
-  <g transform="translate(320, 25)">
-    <!-- Column Card -->
-    <rect width="260" height="270" rx="10" fill="url(#colBg)" stroke="#38bdf8" stroke-width="1" class="col-border" />
+  <g transform="translate(320, 20)">
+    <rect width="260" height="295" rx="10" fill="url(#colBg)" stroke="#38bdf8" stroke-width="1" class="col-border" />
     
     <!-- Column Header -->
-    <g transform="translate(20, 28)">
-      <circle cx="0" cy="0" r="4.5" fill="#38bdf8" class="chip-led-2" filter="url(#skGlow)" />
+    <g transform="translate(20, 26)">
+      <circle cx="0" cy="0" r="4.5" fill="#38bdf8" class="chip-led" filter="url(#skGlow)" />
       <text x="12" y="4" class="col-title">Programming &amp; Development</text>
     </g>
 
-    <!-- Skill 1: C Language -->
-    <g transform="translate(20, 48)">
-      <rect width="220" height="32" rx="6" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
-      <circle cx="16" cy="16" r="3.5" fill="#38bdf8" class="chip-led-1" />
-      <text x="32" y="20" class="skill-text">C Language</text>
+    <!-- Skill 1: C Language (Official C Hexagon Logo) -->
+    <g transform="translate(18, 48)">
+      <rect width="224" height="42" rx="7" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
+      <g transform="translate(14, 9) scale(0.95)">
+        <polygon points="12,1 23,7 23,19 12,25 1,19 1,7" fill="#1e293b" stroke="#0284c7" stroke-width="1.5" />
+        <text x="12" y="17" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-weight="900" font-size="13px" fill="#38bdf8">C</text>
+      </g>
+      <text x="46" y="26" class="skill-text">C Language</text>
     </g>
 
-    <!-- Skill 2: Python -->
-    <g transform="translate(20, 88)">
-      <rect width="220" height="32" rx="6" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
-      <circle cx="16" cy="16" r="3.5" fill="#00f2fe" class="chip-led-2" />
-      <text x="32" y="20" class="skill-text">Python</text>
+    <!-- Skill 2: Python (Official Python Dual-Snake Logo) -->
+    <g transform="translate(18, 98)">
+      <rect width="224" height="42" rx="7" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
+      <g transform="translate(14, 9) scale(0.95)">
+        <!-- Blue Top Snake -->
+        <path d="M 12,2 C 7,2 7,4 7,4 L 7,8 L 13,8 L 13,9 L 4,9 C 4,9 2,9 2,14 C 2,19 4,19 4,19 L 6,19 L 6,16 C 6,13 8,13 11,13 L 15,13 C 17,13 18,11 18,9 L 18,5 C 18,3 16,2 12,2 Z" fill="#38bdf8" />
+        <circle cx="9" cy="5" r="1" fill="#ffffff" />
+        <!-- Yellow Bottom Snake -->
+        <path d="M 12,24 C 17,24 17,22 17,22 L 17,18 L 11,18 L 11,17 L 20,17 C 20,17 22,17 22,12 C 22,7 20,7 20,7 L 18,7 L 18,10 C 18,13 16,13 13,13 L 9,13 C 7,13 6,15 6,17 L 6,21 C 6,23 8,24 12,24 Z" fill="#facc15" />
+        <circle cx="15" cy="21" r="1" fill="#ffffff" />
+      </g>
+      <text x="46" y="26" class="skill-text">Python</text>
     </g>
 
-    <!-- Skill 3: HTML5 & CSS3 -->
-    <g transform="translate(20, 128)">
-      <rect width="220" height="32" rx="6" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
-      <circle cx="16" cy="16" r="3.5" fill="#38bdf8" class="chip-led-3" />
-      <text x="32" y="20" class="skill-text">HTML5 &amp; CSS3</text>
+    <!-- Skill 3: HTML5 (Official HTML5 Orange Shield) -->
+    <g transform="translate(18, 148)">
+      <rect width="224" height="42" rx="7" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
+      <g transform="translate(14, 9) scale(0.95)">
+        <polygon points="2,1 22,1 20,23 12,25 4,23" fill="#e44d26" />
+        <polygon points="12,3 20,3 18,21 12,23" fill="#f16529" />
+        <text x="12" y="17" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-weight="900" font-size="11px" fill="#ffffff">5</text>
+      </g>
+      <text x="46" y="26" class="skill-text">HTML5</text>
     </g>
 
-    <!-- Skill 4: Node.js -->
-    <g transform="translate(20, 168)">
-      <rect width="220" height="32" rx="6" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
-      <circle cx="16" cy="16" r="3.5" fill="#00f2fe" class="chip-led-4" />
-      <text x="32" y="20" class="skill-text">Node.js</text>
+    <!-- Skill 4: CSS3 (Official CSS3 Blue Shield) -->
+    <g transform="translate(18, 198)">
+      <rect width="224" height="42" rx="7" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
+      <g transform="translate(14, 9) scale(0.95)">
+        <polygon points="2,1 22,1 20,23 12,25 4,23" fill="#264de4" />
+        <polygon points="12,3 20,3 18,21 12,23" fill="#2965f1" />
+        <text x="12" y="17" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-weight="900" font-size="11px" fill="#ffffff">3</text>
+      </g>
+      <text x="46" y="26" class="skill-text">CSS3</text>
     </g>
 
-    <!-- Skill 5: Engineering Scripts -->
-    <g transform="translate(20, 208)">
-      <rect width="220" height="32" rx="6" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
-      <circle cx="16" cy="16" r="3.5" fill="#38bdf8" class="chip-led-5" />
-      <text x="32" y="20" class="skill-text">Automation Scripting</text>
+    <!-- Skill 5: Node.js (Official Node.js Green Hexagon Logo) -->
+    <g transform="translate(18, 248)">
+      <rect width="224" height="36" rx="6" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
+      <g transform="translate(14, 6) scale(0.95)">
+        <polygon points="12,1 23,7 23,19 12,25 1,19 1,7" fill="#15803d" />
+        <text x="12" y="17" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-weight="800" font-size="11px" fill="#ffffff">JS</text>
+      </g>
+      <text x="46" y="22" class="skill-text">Node.js</text>
     </g>
   </g>
 
   <!-- ==================== COLUMN 3: Database & Systems ==================== -->
-  <g transform="translate(605, 25)">
-    <!-- Column Card -->
-    <rect width="260" height="270" rx="10" fill="url(#colBg)" stroke="#0284c7" stroke-width="1" class="col-border" />
+  <g transform="translate(605, 20)">
+    <rect width="260" height="295" rx="10" fill="url(#colBg)" stroke="#0284c7" stroke-width="1" class="col-border" />
     
     <!-- Column Header -->
-    <g transform="translate(20, 28)">
-      <circle cx="0" cy="0" r="4.5" fill="#00f2fe" class="chip-led-3" filter="url(#skGlow)" />
+    <g transform="translate(20, 26)">
+      <circle cx="0" cy="0" r="4.5" fill="#00f2fe" class="chip-led" filter="url(#skGlow)" />
       <text x="12" y="4" class="col-title">Database &amp; Systems</text>
     </g>
 
-    <!-- Skill 1: DBMS -->
-    <g transform="translate(20, 52)">
-      <rect width="220" height="36" rx="6" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
-      <circle cx="16" cy="18" r="3.5" fill="#00f2fe" class="chip-led-1" />
-      <text x="32" y="22" class="skill-text">DBMS</text>
+    <!-- Skill 1: DBMS (Official 3-Tier Database Cylinder) -->
+    <g transform="translate(18, 48)">
+      <rect width="224" height="42" rx="7" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
+      <g transform="translate(14, 9) scale(0.95)">
+        <!-- Top Cylinder -->
+        <ellipse cx="12" cy="5" rx="10" ry="3.5" fill="#0284c7" />
+        <path d="M 2,5 L 2,12 A 10,3.5 0 0,0 22,12 L 22,5" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2" />
+        <ellipse cx="12" cy="12" rx="10" ry="3.5" fill="#0284c7" opacity="0.6" />
+        <!-- Bottom Cylinder -->
+        <path d="M 2,12 L 2,19 A 10,3.5 0 0,0 22,19 L 22,12" fill="#0f172a" stroke="#00f2fe" stroke-width="1.2" />
+        <ellipse cx="12" cy="19" rx="10" ry="3.5" fill="#0284c7" opacity="0.8" />
+      </g>
+      <text x="46" y="26" class="skill-text">DBMS</text>
     </g>
 
-    <!-- Skill 2: Relational Concepts -->
-    <g transform="translate(20, 98)">
-      <rect width="220" height="36" rx="6" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
-      <circle cx="16" cy="18" r="3.5" fill="#38bdf8" class="chip-led-2" />
-      <text x="32" y="22" class="skill-text">Relational Concepts</text>
+    <!-- Skill 2: Relational Databases -->
+    <g transform="translate(18, 98)">
+      <rect width="224" height="42" rx="7" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
+      <g transform="translate(14, 10) scale(0.95)">
+        <rect x="2" y="2" width="20" height="20" rx="3" fill="#0f172a" stroke="#38bdf8" stroke-width="1.4" />
+        <line x1="2" y1="8" x2="22" y2="8" stroke="#00f2fe" stroke-width="1.2" />
+        <line x1="10" y1="8" x2="10" y2="22" stroke="#38bdf8" stroke-width="1.2" />
+      </g>
+      <text x="46" y="26" class="skill-text">Relational Databases</text>
     </g>
 
-    <!-- Skill 3: Structured Querying -->
-    <g transform="translate(20, 144)">
-      <rect width="220" height="36" rx="6" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
-      <circle cx="16" cy="18" r="3.5" fill="#00f2fe" class="chip-led-3" />
-      <text x="32" y="22" class="skill-text">Data Architecture</text>
+    <!-- Skill 3: SQL & Structured Data -->
+    <g transform="translate(18, 148)">
+      <rect width="224" height="42" rx="7" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
+      <g transform="translate(14, 10) scale(0.95)">
+        <polygon points="12,1 23,7 23,19 12,25 1,19 1,7" fill="#0f172a" stroke="#00f2fe" stroke-width="1.4" />
+        <text x="12" y="17" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-weight="800" font-size="9px" fill="#38bdf8">SQL</text>
+      </g>
+      <text x="46" y="26" class="skill-text">SQL Architecture</text>
     </g>
 
     <!-- Skill 4: System Integration -->
-    <g transform="translate(20, 190)">
-      <rect width="220" height="36" rx="6" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
-      <circle cx="16" cy="18" r="3.5" fill="#38bdf8" class="chip-led-4" />
-      <text x="32" y="22" class="skill-text">System Integration</text>
+    <g transform="translate(18, 198)">
+      <rect width="224" height="42" rx="7" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
+      <g transform="translate(14, 11) scale(0.95)">
+        <circle cx="6" cy="12" r="4" fill="#0f172a" stroke="#38bdf8" stroke-width="1.4" />
+        <circle cx="18" cy="12" r="4" fill="#0f172a" stroke="#00f2fe" stroke-width="1.4" />
+        <path d="M 10,12 L 14,12" stroke="#ffffff" stroke-width="1.5" />
+      </g>
+      <text x="46" y="26" class="skill-text">System Integration</text>
+    </g>
+
+    <!-- Skill 5: Hardware-to-Data -->
+    <g transform="translate(18, 248)">
+      <rect width="224" height="36" rx="6" fill="url(#chipBg)" stroke="#0284c7" stroke-width="1" />
+      <circle cx="26" cy="18" r="4" fill="#38bdf8" class="chip-led" />
+      <text x="46" y="22" class="skill-text">Telemetry &amp; Logging</text>
     </g>
   </g>
 </svg>

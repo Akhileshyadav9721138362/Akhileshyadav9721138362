@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" width="100%" height="100%">
+  <defs>
+    <linearGradient id="ljBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050b14" />
+      <stop offset="50%" stop-color="#091629" />
+      <stop offset="100%" stop-color="#040912" />
+    </linearGradient>
+
+    <linearGradient id="busGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="50%" stop-color="#00f2fe" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+
+    <filter id="ljGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="ljGlowIntense" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur1" />
+      <feGaussianBlur stdDeviation="2" result="blur2" />
+      <feMerge>
+        <feMergeNode in="blur1" />
+        <feMergeNode in="blur2" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <pattern id="ljGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.4" />
+    </pattern>
+  </defs>
+
+  <style>
+    .step-num { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-weight: 800; font-size: 13px; fill: #050b14; }
+    .step-title { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-weight: 700; font-size: 12px; fill: #f1f5f9; }
+    .step-sub { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-weight: 500; font-size: 10px; fill: #94a3b8; }
+
+    @keyframes transmitPulse {
+      0% { stroke-dashoffset: 720; }
+      100% { stroke-dashoffset: 0; }
+    }
+
+    @keyframes nodeAura {
+      0%, 100% { opacity: 0.4; }
+      50% { opacity: 1; }
+    }
+
+    @keyframes ripplePulse {
+      0% { r: 16px; opacity: 0.9; stroke-width: 2px; }
+      100% { r: 28px; opacity: 0; stroke-width: 0.5px; }
+    }
+
+    .transmission-line {
+      stroke-dasharray: 24 16;
+      animation: transmitPulse 3.5s linear infinite;
+    }
+
+    .pulse-ring-1 { animation: ripplePulse 2.5s infinite cubic-bezier(0.2, 0.6, 0.4, 1); }
+    .pulse-ring-2 { animation: ripplePulse 2.5s infinite cubic-bezier(0.2, 0.6, 0.4, 1) 0.5s; }
+    .pulse-ring-3 { animation: ripplePulse 2.5s infinite cubic-bezier(0.2, 0.6, 0.4, 1) 1s; }
+    .pulse-ring-4 { animation: ripplePulse 2.5s infinite cubic-bezier(0.2, 0.6, 0.4, 1) 1.5s; }
+    .pulse-ring-5 { animation: ripplePulse 2.5s infinite cubic-bezier(0.2, 0.6, 0.4, 1) 2s; }
+
+    .node-glow-1 { animation: nodeAura 2.5s infinite ease-in-out; }
+    .node-glow-2 { animation: nodeAura 2.5s infinite ease-in-out 0.5s; }
+    .node-glow-3 { animation: nodeAura 2.5s infinite ease-in-out 1s; }
+    .node-glow-4 { animation: nodeAura 2.5s infinite ease-in-out 1.5s; }
+    .node-glow-5 { animation: nodeAura 2.5s infinite ease-in-out 2s; }
+  </style>
+
+  <!-- Container -->
+  <rect width="900" height="190" rx="14" fill="url(#ljBg)" stroke="#1e293b" stroke-width="1.2" />
+  <rect width="900" height="190" rx="14" fill="url(#ljGrid)" />
+
+  <!-- Base Grid Wire -->
+  <line x1="90" y1="65" x2="810" y2="65" stroke="#0f2942" stroke-width="4" stroke-linecap="round" />
+  
+  <!-- High Voltage Transmission Line with Flowing Pulse -->
+  <line x1="90" y1="65" x2="810" y2="65" stroke="url(#busGrad)" stroke-width="3" stroke-linecap="round" class="transmission-line" filter="url(#ljGlow)" />
+
+  <!-- Step 1: EE Fundamentals (x = 90) -->
+  <circle cx="90" cy="65" r="16" fill="none" stroke="#00f2fe" class="pulse-ring-1" />
+  <circle cx="90" cy="65" r="22" fill="#00f2fe" opacity="0.15" class="node-glow-1" filter="url(#ljGlow)" />
+  <circle cx="90" cy="65" r="16" fill="#00f2fe" filter="url(#ljGlow)" />
+  <text x="90" y="70" text-anchor="middle" class="step-num">01</text>
+  <text x="90" y="110" text-anchor="middle" class="step-title">EE Fundamentals</text>
+  <text x="90" y="127" text-anchor="middle" class="step-sub">Core Theory &amp; Circuits</text>
+
+  <!-- Step 2: Power Systems (x = 270) -->
+  <circle cx="270" cy="65" r="16" fill="none" stroke="#38bdf8" class="pulse-ring-2" />
+  <circle cx="270" cy="65" r="22" fill="#38bdf8" opacity="0.15" class="node-glow-2" filter="url(#ljGlow)" />
+  <circle cx="270" cy="65" r="16" fill="#38bdf8" filter="url(#ljGlow)" />
+  <text x="270" y="70" text-anchor="middle" class="step-num">02</text>
+  <text x="270" y="110" text-anchor="middle" class="step-title">Power Systems</text>
+  <text x="270" y="127" text-anchor="middle" class="step-sub">Grid &amp; Transmission</text>
+
+  <!-- Step 3: Automation & SCADA (x = 450) -->
+  <circle cx="450" cy="65" r="16" fill="none" stroke="#00f2fe" class="pulse-ring-3" />
+  <circle cx="450" cy="65" r="22" fill="#00f2fe" opacity="0.15" class="node-glow-3" filter="url(#ljGlow)" />
+  <circle cx="450" cy="65" r="16" fill="#00f2fe" filter="url(#ljGlow)" />
+  <text x="450" y="70" text-anchor="middle" class="step-num">03</text>
+  <text x="450" y="110" text-anchor="middle" class="step-title">Automation &amp; SCADA</text>
+  <text x="450" y="127" text-anchor="middle" class="step-sub">Industrial Controls</text>
+
+  <!-- Step 4: Practical Sensing (x = 630) -->
+  <circle cx="630" cy="65" r="16" fill="none" stroke="#38bdf8" class="pulse-ring-4" />
+  <circle cx="630" cy="65" r="22" fill="#38bdf8" opacity="0.15" class="node-glow-4" filter="url(#ljGlow)" />
+  <circle cx="630" cy="65" r="16" fill="#38bdf8" filter="url(#ljGlow)" />
+  <text x="630" y="70" text-anchor="middle" class="step-num">04</text>
+  <text x="630" y="110" text-anchor="middle" class="step-title">Practical Sensing</text>
+  <text x="630" y="127" text-anchor="middle" class="step-sub">Hardware &amp; Prototypes</text>
+
+  <!-- Step 5: Future Systems (x = 810) -->
+  <circle cx="810" cy="65" r="16" fill="none" stroke="#00f2fe" class="pulse-ring-5" />
+  <circle cx="810" cy="65" r="22" fill="#00f2fe" opacity="0.15" class="node-glow-5" filter="url(#ljGlow)" />
+  <circle cx="810" cy="65" r="16" fill="#00f2fe" filter="url(#ljGlow)" />
+  <text x="810" y="70" text-anchor="middle" class="step-num">05</text>
+  <text x="810" y="110" text-anchor="middle" class="step-title">Future Systems</text>
+  <text x="810" y="127" text-anchor="middle" class="step-sub">Smart Grid Applications</text>
+</svg>

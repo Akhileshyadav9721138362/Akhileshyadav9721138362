@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 130" width="100%" height="100%">
+  <defs>
+    <linearGradient id="eduBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050b14" />
+      <stop offset="50%" stop-color="#0e1b30" />
+      <stop offset="100%" stop-color="#060d1a" />
+    </linearGradient>
+
+    <!-- Moving Glow Gradient -->
+    <linearGradient id="liveBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00f2fe">
+        <animate attributeName="stop-color" values="#00f2fe;#38bdf8;#818cf8;#00f2fe" dur="4s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#38bdf8">
+        <animate attributeName="stop-color" values="#38bdf8;#818cf8;#00f2fe;#38bdf8" dur="4s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <filter id="eduGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <pattern id="eduGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.4" />
+    </pattern>
+  </defs>
+
+  <style>
+    .edu-title { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-weight: 700; font-size: 18px; fill: #f8fafc; }
+    .edu-sub { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-weight: 600; font-size: 14px; fill: #38bdf8; }
+    .edu-status { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-weight: 500; font-size: 12px; fill: #94a3b8; }
+    .badge-text { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-weight: 700; font-size: 12px; fill: #e2e8f0; }
+
+    @keyframes liveBeacon {
+      0%, 100% { r: 4px; opacity: 0.6; }
+      50% { r: 6px; opacity: 1; filter: drop-shadow(0 0 8px #00f2fe); }
+    }
+
+    @keyframes traceFlow {
+      0% { stroke-dashoffset: 40; }
+      100% { stroke-dashoffset: 0; }
+    }
+
+    .status-dot {
+      animation: liveBeacon 1.8s infinite ease-in-out;
+    }
+
+    .trace-line {
+      stroke-dasharray: 6 4;
+      animation: traceFlow 2s linear infinite;
+    }
+  </style>
+
+  <!-- Container -->
+  <rect width="900" height="130" rx="12" fill="url(#eduBg)" stroke="#1e293b" stroke-width="1.2" />
+  <rect width="900" height="130" rx="12" fill="url(#eduGrid)" />
+
+  <!-- Left Accent Animated Bar -->
+  <rect x="0" y="0" width="5" height="130" rx="2" fill="url(#liveBar)" filter="url(#eduGlow)" />
+
+  <!-- Circuit Schematic Accent -->
+  <path d="M 35,65 L 75,65" fill="none" stroke="#0284c7" stroke-width="1.5" />
+  <path d="M 35,65 L 75,65" fill="none" stroke="#00f2fe" stroke-width="1.8" class="trace-line" filter="url(#eduGlow)" />
+  <circle cx="75" cy="65" r="4" fill="#00f2fe" class="status-dot" filter="url(#eduGlow)" />
+
+  <!-- Education Text Info -->
+  <g transform="translate(100, 38)">
+    <text x="0" y="0" class="edu-title">Lovely Professional University, Punjab</text>
+    <text x="0" y="28" class="edu-sub">Bachelor of Technology (B.Tech) — Electrical Engineering</text>
+    <text x="0" y="52" class="edu-status">Status: 2nd Year Undergraduate • Academic Focus on Power Systems &amp; Automation</text>
+  </g>
+
+  <!-- Right Status Badge (Spacious Non-Overlapping Layout) -->
+  <g transform="translate(695, 48)">
+    <rect width="175" height="34" rx="17" fill="#0f172a" stroke="#00f2fe" stroke-width="1.2" />
+    <circle cx="20" cy="17" r="4.5" fill="#00f2fe" class="status-dot" filter="url(#eduGlow)" />
+    <text x="36" y="21.5" class="badge-text">2nd Year (Ongoing)</text>
+  </g>
+</svg>

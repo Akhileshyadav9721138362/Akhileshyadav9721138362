@@ -134,21 +134,10 @@
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 Engineering & GitHub Telemetry
 
 <div align="center">
-  <table border="0">
-    <tr>
-      <td align="center">
-        <img src="https://github-readme-stats.vercel.app/api?username=Akhileshyadav9721138362&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=0284c7&text_color=94a3b8" alt="Akhilesh's GitHub Stats" />
-      </td>
-      <td align="center">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akhileshyadav9721138362&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=94a3b8" alt="Top Languages" />
-      </td>
-    </tr>
-  </table>
-  <br />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Akhileshyadav9721138362&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=0284c7&currStreakLabel=38bdf8" alt="GitHub Streak" />
+  <img src="./assets/github_stats.svg" alt="Engineering & GitHub Telemetry" width="100%" />
 </div>
 
 ---

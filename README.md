@@ -58,39 +58,9 @@
 
 ## 🛠️ Technical Skills
 
-<table align="center" width="100%">
-  <thead>
-    <tr>
-      <th width="33%" align="center">⚡ Engineering & Automation</th>
-      <th width="33%" align="center">💻 Programming & Development</th>
-      <th width="34%" align="center">🗄️ Database & Systems</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr valign="top">
-      <td align="center">
-        <br />
-        <img src="https://img.shields.io/badge/Power_Systems-0A2540?style=flat-square&logo=powerpages&logoColor=38bdf8" alt="Power Systems" /><br /><br />
-        <img src="https://img.shields.io/badge/PLC_Automation-1E293B?style=flat-square&logo=dependabot&logoColor=38bdf8" alt="PLC" /><br /><br />
-        <img src="https://img.shields.io/badge/SCADA_Systems-0F172A?style=flat-square&logo=serverfault&logoColor=38bdf8" alt="SCADA" /><br /><br />
-        <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white" alt="MATLAB" /><br /><br />
-      </td>
-      <td align="center">
-        <br />
-        <img src="https://img.shields.io/badge/C_Language-A8B9CC?style=flat-square&logo=c&logoColor=1E293B" alt="C" /><br /><br />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /><br /><br />
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /><br /><br />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" /><br /><br />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /><br /><br />
-      </td>
-      <td align="center">
-        <br />
-        <img src="https://img.shields.io/badge/DBMS-003545?style=flat-square&logo=databricks&logoColor=38bdf8" alt="DBMS" /><br /><br />
-        <img src="https://img.shields.io/badge/Relational_Concepts-1E293B?style=flat-square&logo=sqlite&logoColor=38bdf8" alt="Databases" /><br /><br />
-      </td>
-    </tr>
-  </tbody>
-</table>
+<div align="center">
+  <img src="./assets/skills.svg" alt="Technical Skills Matrix" width="100%" />
+</div>
 
 ---
 

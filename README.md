@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Akhilesh Yadav - Electrical Engineering Header Banner" width="100%" />
+<img src="./assets/header.svg?v=2" alt="Akhilesh Yadav - Electrical Engineering Header Banner" width="100%" />
 
 <br /><br />
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/akhilesh-yadav-618a7938a/"><img src="./assets/btn_linkedin.svg" alt="LinkedIn" height="38" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/Akhileshyadav9721138362"><img src="./assets/btn_github.svg" alt="GitHub" height="38" /></a>&nbsp;&nbsp;
-  <a href="mailto:akhileshyadav972113@gmail.com"><img src="./assets/btn_email.svg" alt="Email" height="38" /></a>
+  <a href="https://www.linkedin.com/in/akhilesh-yadav-618a7938a/"><img src="./assets/btn_linkedin.svg?v=2" alt="LinkedIn" height="38" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Akhileshyadav9721138362"><img src="./assets/btn_github.svg?v=2" alt="GitHub" height="38" /></a>&nbsp;&nbsp;
+  <a href="mailto:akhileshyadav972113@gmail.com"><img src="./assets/btn_email.svg?v=2" alt="Email" height="38" /></a>
 </p>
 
 ---
@@ -34,7 +34,7 @@
 ## ⚡ Current Focus
 
 <div align="center">
-  <img src="./assets/current_focus.svg" alt="Current Focus Blueprint" width="100%" />
+  <img src="./assets/current_focus.svg?v=2" alt="Current Focus Blueprint" width="100%" />
 </div>
 
 <br />
@@ -51,7 +51,7 @@
 ## 🛠️ Technical Skills
 
 <div align="center">
-  <img src="./assets/skills.svg" alt="Technical Skills Matrix" width="100%" />
+  <img src="./assets/skills.svg?v=2" alt="Technical Skills Matrix" width="100%" />
 </div>
 
 ---
@@ -69,7 +69,7 @@
 ## 📁 Featured Project
 
 <div align="center">
-  <img src="./assets/project_card.svg" alt="Physical Deterioration Detecting Sensor" width="100%" />
+  <img src="./assets/project_card.svg?v=2" alt="Physical Deterioration Detecting Sensor" width="100%" />
 </div>
 
 <br />
@@ -83,7 +83,7 @@
 ## 🎓 Education
 
 <div align="center">
-  <img src="./assets/education.svg" alt="Education - Lovely Professional University" width="100%" />
+  <img src="./assets/education.svg?v=2" alt="Education - Lovely Professional University" width="100%" />
 </div>
 
 ---
@@ -91,7 +91,7 @@
 ## 🗺️ Learning Journey
 
 <div align="center">
-  <img src="./assets/learning_journey.svg" alt="Engineering Learning Roadmap" width="100%" />
+  <img src="./assets/learning_journey.svg?v=2" alt="Engineering Learning Roadmap" width="100%" />
 </div>
 
 ---
@@ -99,7 +99,7 @@
 ## 📊 Engineering & GitHub Telemetry
 
 <div align="center">
-  <img src="./assets/github_stats.svg" alt="Engineering & GitHub Telemetry" width="100%" />
+  <img src="./assets/github_stats.svg?v=2" alt="Engineering & GitHub Telemetry" width="100%" />
 </div>
 
 ---
@@ -115,9 +115,9 @@
 I am always interested in learning, building, and connecting with peers, mentors, and professionals working on engineering, power systems, automation, and technological innovation.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/akhilesh-yadav-618a7938a/"><img src="./assets/btn_linkedin.svg" alt="LinkedIn" height="38" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/Akhileshyadav9721138362"><img src="./assets/btn_github.svg" alt="GitHub" height="38" /></a>&nbsp;&nbsp;
-  <a href="mailto:akhileshyadav972113@gmail.com"><img src="./assets/btn_email.svg" alt="Email" height="38" /></a>
+  <a href="https://www.linkedin.com/in/akhilesh-yadav-618a7938a/"><img src="./assets/btn_linkedin.svg?v=2" alt="LinkedIn" height="38" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Akhileshyadav9721138362"><img src="./assets/btn_github.svg?v=2" alt="GitHub" height="38" /></a>&nbsp;&nbsp;
+  <a href="mailto:akhileshyadav972113@gmail.com"><img src="./assets/btn_email.svg?v=2" alt="Email" height="38" /></a>
 </p>
 
 <div align="center">
